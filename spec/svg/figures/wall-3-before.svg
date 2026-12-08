@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="176" viewBox="0 0 1008 176">
+<rect x="0" y="0" width="1008" height="176" fill="#FFFFFF"/>
+<rect x="8" y="8" width="992" height="160" fill="#F5F7FA"/>
+  <rect x="8" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="8.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <polygon points="77.646,47.157 116.633,123.274 38.659,123.274" fill="#2B3548"/>
+  <polygon points="77.646,78.717 99.924,115.848 55.367,115.848" fill="#FFFFFF"/>
+  <polygon points="77.646,95.426 88.785,115.848 66.507,115.848" fill="#2B3548"/>
+  <text x="140.767" y="96.336" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.843" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.408">北辰医疗</text>
+  <text x="140.767" y="119.612" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.603" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.928">BEICHEN</text>
+  <rect x="344" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="344.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <rect x="377.247" y="78.833" width="36.669" height="36.669" rx="5.5" fill="#2B3548"/>
+  <rect x="402.915" y="58.665" width="36.669" height="36.669" rx="5.5" fill="#2B3548"/>
+  <rect x="421.25" y="89.833" width="33.002" height="33.002" rx="5.5" fill="#2B3548"/>
+  <text x="478.087" y="96.232" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.336" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.403">澄合教育</text>
+  <text x="478.087" y="119.219" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.459" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.917">CHENGHE</text>
+  <rect x="680" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="680.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <polyline points="708.863,99.125 727.405,73.166 745.947,99.125 764.49,73.166 786.741,95.417" fill="none" stroke="#2B3548" stroke-width="12.98" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="708.863,123.231 731.113,110.251 755.219,123.231 790.449,112.105" fill="none" stroke="#2B3548" stroke-width="10.198" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="812.7" y="96.326" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.793" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.408">屿见文旅</text>
+  <text x="812.7" y="119.573" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.589" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.927">YUJIAN</text>
+</svg>

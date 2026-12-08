@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="352" viewBox="0 0 1008 352">
+<rect x="0" y="0" width="1008" height="352" fill="#FFFFFF"/>
+<rect x="8" y="8" width="992" height="336" fill="#F5F7FA"/>
+  <rect x="8" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="8.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <rect x="41.28" y="73.343" width="16.489" height="49.468" rx="4.58" fill="#2B3548"/>
+  <rect x="69.678" y="51.357" width="16.489" height="71.454" rx="4.58" fill="#2B3548"/>
+  <rect x="98.077" y="64.182" width="16.489" height="58.629" rx="4.58" fill="#2B3548"/>
+  <text x="142.049" y="96.226" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.307" font-weight="600" fill="#2B3548" text-anchor="start" letter-spacing="0.403">示例科技</text>
+  <text x="142.049" y="119.197" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.451" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.916">SHILI TECH</text>
+  <rect x="344" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="344.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <polygon points="413.699,45.571 443.215,88 413.699,88" fill="#2B3548"/>
+  <polygon points="413.699,130.429 384.183,88 413.699,88" fill="#2B3548"/>
+  <polygon points="413.699,45.571 413.699,88 384.183,88" fill="#2B3548"/>
+  <polygon points="443.215,88 413.699,130.429 413.699,88" fill="#2B3548"/>
+  <text x="476.42" y="96.283" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.584" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.406">示例资本</text>
+  <text x="476.42" y="119.411" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.53" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.922">SHILI CAPITAL</text>
+  <rect x="680" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="680.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <circle cx="751.735" cy="88" r="36.733" fill="none" stroke="#2B3548" stroke-width="10.102"/>
+  <circle cx="751.735" cy="88" r="19.285" fill="none" stroke="#2B3548" stroke-width="9.183"/>
+  <circle cx="751.735" cy="88" r="5.969" fill="#2B3548"/>
+  <text x="814.182" y="96.247" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.407" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.404">星桥数据</text>
+  <text x="814.182" y="119.274" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.479" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.918">STARBRIDGE</text>
+  <rect x="8" y="184" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="8.5" y="184.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <polygon points="77.678,225.165 111.31,244.583 111.31,283.417 77.678,302.835 44.047,283.417 44.047,244.583" fill="#2B3548"/>
+  <rect x="66.583" y="252.904" width="22.191" height="22.191" rx="3.699" fill="#FFFFFF"/>
+  <rect x="66.583" y="252.904" width="22.191" height="8.322" rx="2.774" fill="#2B3548"/>
+  <text x="140.553" y="272.303" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.684" font-weight="600" fill="#2B3548" text-anchor="start" letter-spacing="0.407">蓝湾实业</text>
+  <text x="140.553" y="295.488" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.558" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.925">BLUEBAY</text>
+  <rect x="344" y="184" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="344.5" y="184.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <polyline points="387.617,234.264 411.778,264 387.617,293.736" fill="none" stroke="#2B3548" stroke-width="14.868" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="413.637,234.264 439.656,264 413.637,293.736" fill="none" stroke="#2B3548" stroke-width="14.868" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="476.826" y="272.345" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.887" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.409">云杉咨询</text>
+  <text x="476.826" y="295.646" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.616" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.929">YUNSHAN</text>
+  <rect x="680" y="184" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="680.5" y="184.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <polyline points="737.002,229.043 718.603,229.043 718.603,298.957 737.002,298.957" fill="none" stroke="#2B3548" stroke-width="10.119" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="766.44,229.043 784.838,229.043 784.838,298.957 766.44,298.957" fill="none" stroke="#2B3548" stroke-width="10.119" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="751.721" cy="264" r="7.359" fill="#2B3548"/>
+  <text x="814.276" y="272.261" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.477" font-weight="600" fill="#2B3548" text-anchor="start" letter-spacing="0.405">拓远物流</text>
+  <text x="814.276" y="295.328" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.499" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.92">TUOYUAN</text>
+</svg>

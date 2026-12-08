@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="498" height="92" viewBox="0 0 498 92">
+<rect x="0" y="0" width="498" height="92" fill="#FFFFFF"/>
+<rect x="14" y="21.926" width="12.8" height="48.64" rx="4.48" fill="#121A2B"/>
+  <rect x="54.96" y="21.926" width="12.8" height="48.64" rx="4.48" fill="#121A2B"/>
+  <rect x="26.8" y="42.406" width="28.16" height="8.96" fill="#121A2B"/>
+  <text x="84.4" y="51.993" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="28.16" font-weight="600" fill="#121A2B" text-anchor="start" letter-spacing="0.282">汇屿空间</text>
+  <text x="84.4" y="68.041" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="500" fill="#121A2B" text-anchor="start" letter-spacing="0.64">HUIYU SPACE</text>
+  <text x="220.4" y="57.766" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="32" font-weight="400" fill="#5A6579" text-anchor="start">×</text>
+  <polygon points="311.45,14 333.881,46.246 311.45,46.246" fill="#121A2B"/>
+  <polygon points="311.45,78.491 289.018,46.246 311.45,46.246" fill="#121A2B"/>
+  <polygon points="311.45,14 311.45,46.246 289.018,46.246" fill="#121A2B"/>
+  <polygon points="333.881,46.246 311.45,78.491 311.45,46.246" fill="#121A2B"/>
+  <text x="359.117" y="52.541" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="30.844" font-weight="500" fill="#121A2B" text-anchor="start" letter-spacing="0.308">示例资本</text>
+  <text x="359.117" y="70.118" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.762" font-weight="500" fill="#121A2B" text-anchor="start" letter-spacing="0.701">SHILI CAPITAL</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1123" height="793" viewBox="0 0 1123 793">
+<rect x="0" y="0" width="1123" height="793" fill="#FFFFFF"/>
+<text x="56" y="40" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="500" fill="#5A6579" text-anchor="start" letter-spacing="0.06">品牌规范 · 04 联合标识</text>
+  <text x="56" y="74" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#121A2B" text-anchor="start">标志墙 3 / 6</text>
+  <text x="1067" y="40" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9" font-weight="400" fill="#5A6579" text-anchor="end">v1.0.0 · 2026-12-08</text>
+  <polyline points="56,92 1067,92" fill="none" stroke="#C9D2E0" stroke-width="1" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="56" y="766" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="start">汇屿空间 · 会员空间平台  品牌规范  S2-BRAND-004</text>
+  <text x="1067" y="766" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="end">04 联合标识  ·  6 / 10</text>
+  <rect x="56" y="131" width="3" height="16" fill="#1F4FD1"/>
+  <text x="68" y="143" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#121A2B" text-anchor="start">标志墙模板：3 格与 6 格</text>
+  <text x="222" y="143" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#5A6579" text-anchor="start">单元格锁定，替换内容不改布局</text>
+  <text x="164.7" y="188" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#121A2B" text-anchor="start">标志墙 / 3</text>
+  <text x="219.7" y="188" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="start">3 × 1 格  ·  单元格 320×160  ·  内边距 24  ·  间距 16</text>
+  <rect x="164.7" y="200" width="793.6" height="128" fill="#F5F7FA"/>
+  <rect x="164.7" y="200" width="256" height="128" fill="#FFFFFF"/>
+  <rect x="165.1" y="200.4" width="255.2" height="127.2" fill="none" stroke="#DFE5EF" stroke-width="0.8"/>
+  <rect x="191.324" y="252.274" width="13.192" height="39.575" rx="3.664" fill="#2B3548"/>
+  <rect x="214.043" y="234.686" width="13.192" height="57.163" rx="3.664" fill="#2B3548"/>
+  <rect x="236.761" y="244.946" width="13.192" height="46.903" rx="3.664" fill="#2B3548"/>
+  <text x="271.939" y="270.581" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="32.246" font-weight="600" fill="#2B3548" text-anchor="start" letter-spacing="0.322">示例科技</text>
+  <text x="271.939" y="288.958" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.161" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.733">SHILI TECH</text>
+  <rect x="433.5" y="200" width="256" height="128" fill="#FFFFFF"/>
+  <rect x="433.9" y="200.4" width="255.2" height="127.2" fill="none" stroke="#DFE5EF" stroke-width="0.8"/>
+  <polygon points="489.259,230.057 512.872,264 489.259,264" fill="#2B3548"/>
+  <polygon points="489.259,297.943 465.646,264 489.259,264" fill="#2B3548"/>
+  <polygon points="489.259,230.057 489.259,264 465.646,264" fill="#2B3548"/>
+  <polygon points="512.872,264 489.259,297.943 489.259,264" fill="#2B3548"/>
+  <text x="539.436" y="270.626" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="32.467" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.325">示例资本</text>
+  <text x="539.436" y="289.129" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.224" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.738">SHILI CAPITAL</text>
+  <rect x="702.3" y="200" width="256" height="128" fill="#FFFFFF"/>
+  <rect x="702.7" y="200.4" width="255.2" height="127.2" fill="none" stroke="#DFE5EF" stroke-width="0.8"/>
+  <circle cx="759.688" cy="264" r="29.387" fill="none" stroke="#2B3548" stroke-width="8.081"/>
+  <circle cx="759.688" cy="264" r="15.428" fill="none" stroke="#2B3548" stroke-width="7.347"/>
+  <circle cx="759.688" cy="264" r="4.775" fill="#2B3548"/>
+  <text x="809.645" y="270.597" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="32.325" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.323">星桥数据</text>
+  <text x="809.645" y="289.019" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.183" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.735">STARBRIDGE</text>
+  <text x="56" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9" font-weight="400" fill="#2B3548" text-anchor="start">3 格：三列单行，用于「主办 + 两家合作方」的页脚级署名；单格 320×160，内边距 24。</text>
+  <text x="164.7" y="408" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#121A2B" text-anchor="start">标志墙 / 6</text>
+  <text x="219.7" y="408" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="start">3 × 2 格  ·  单元格 320×160  ·  内边距 24  ·  间距 16</text>
+  <rect x="164.7" y="420" width="793.6" height="268.8" fill="#F5F7FA"/>
+  <rect x="164.7" y="420" width="256" height="128" fill="#FFFFFF"/>
+  <rect x="165.1" y="420.4" width="255.2" height="127.2" fill="none" stroke="#DFE5EF" stroke-width="0.8"/>
+  <rect x="191.324" y="472.274" width="13.192" height="39.575" rx="3.664" fill="#2B3548"/>
+  <rect x="214.043" y="454.686" width="13.192" height="57.163" rx="3.664" fill="#2B3548"/>
+  <rect x="236.761" y="464.946" width="13.192" height="46.903" rx="3.664" fill="#2B3548"/>
+  <text x="271.939" y="490.581" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="32.246" font-weight="600" fill="#2B3548" text-anchor="start" letter-spacing="0.322">示例科技</text>
+  <text x="271.939" y="508.958" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.161" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.733">SHILI TECH</text>
+  <rect x="433.5" y="420" width="256" height="128" fill="#FFFFFF"/>
+  <rect x="433.9" y="420.4" width="255.2" height="127.2" fill="none" stroke="#DFE5EF" stroke-width="0.8"/>
+  <polygon points="489.259,450.057 512.872,484 489.259,484" fill="#2B3548"/>
+  <polygon points="489.259,517.943 465.646,484 489.259,484" fill="#2B3548"/>
+  <polygon points="489.259,450.057 489.259,484 465.646,484" fill="#2B3548"/>
+  <polygon points="512.872,484 489.259,517.943 489.259,484" fill="#2B3548"/>
+  <text x="539.436" y="490.626" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="32.467" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.325">示例资本</text>
+  <text x="539.436" y="509.129" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.224" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.738">SHILI CAPITAL</text>
+  <rect x="702.3" y="420" width="256" height="128" fill="#FFFFFF"/>
+  <rect x="702.7" y="420.4" width="255.2" height="127.2" fill="none" stroke="#DFE5EF" stroke-width="0.8"/>
+  <circle cx="759.688" cy="484" r="29.387" fill="none" stroke="#2B3548" stroke-width="8.081"/>
+  <circle cx="759.688" cy="484" r="15.428" fill="none" stroke="#2B3548" stroke-width="7.347"/>
+  <circle cx="759.688" cy="484" r="4.775" fill="#2B3548"/>
+  <text x="809.645" y="490.597" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="32.325" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.323">星桥数据</text>
+  <text x="809.645" y="509.019" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.183" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.735">STARBRIDGE</text>
+  <rect x="164.7" y="560.8" width="256" height="128" fill="#FFFFFF"/>
+  <rect x="165.1" y="561.2" width="255.2" height="127.2" fill="none" stroke="#DFE5EF" stroke-width="0.8"/>
+  <polygon points="220.443,593.732 247.348,609.266 247.348,640.334 220.443,655.868 193.537,640.334 193.537,609.266" fill="#2B3548"/>
+  <rect x="211.566" y="615.924" width="17.753" height="17.753" rx="2.959" fill="#FFFFFF"/>
+  <rect x="211.566" y="615.924" width="17.753" height="6.657" rx="2.219" fill="#2B3548"/>
+  <text x="270.743" y="631.443" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="32.547" font-weight="600" fill="#2B3548" text-anchor="start" letter-spacing="0.325">蓝湾实业</text>
+  <text x="270.743" y="649.991" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.246" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.74">BLUEBAY</text>
+  <rect x="433.5" y="560.8" width="256" height="128" fill="#FFFFFF"/>
+  <rect x="433.9" y="561.2" width="255.2" height="127.2" fill="none" stroke="#DFE5EF" stroke-width="0.8"/>
+  <polyline points="468.394,601.011 487.723,624.8 468.394,648.589" fill="none" stroke="#2B3548" stroke-width="11.894" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="489.209,601.011 510.025,624.8 489.209,648.589" fill="none" stroke="#2B3548" stroke-width="11.894" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="539.761" y="631.476" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="32.71" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.327">云杉咨询</text>
+  <text x="539.761" y="650.117" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.293" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.743">YUNSHAN</text>
+  <rect x="702.3" y="560.8" width="256" height="128" fill="#FFFFFF"/>
+  <rect x="702.7" y="561.2" width="255.2" height="127.2" fill="none" stroke="#DFE5EF" stroke-width="0.8"/>
+  <polyline points="747.901,596.834 733.183,596.834 733.183,652.766 747.901,652.766" fill="none" stroke="#2B3548" stroke-width="8.095" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="771.452,596.834 786.17,596.834 786.17,652.766 771.452,652.766" fill="none" stroke="#2B3548" stroke-width="8.095" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="759.677" cy="624.8" r="5.888" fill="#2B3548"/>
+  <text x="809.721" y="631.409" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="32.382" font-weight="600" fill="#2B3548" text-anchor="start" letter-spacing="0.324">拓远物流</text>
+  <text x="809.721" y="649.863" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.199" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.736">TUOYUAN</text>
+  <text x="56" y="714.8" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9" font-weight="400" fill="#2B3548" text-anchor="start">6 格：三列两行，用于活动页 / 落地页的合作方区块；与 3 格共用同一单元格尺寸，视觉节奏一致。</text>
+  <text x="56" y="732.8" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="start">单元格底色统一 surface000，墙底 surface050；不留浅灰占位格、不留「虚位」框。</text>
+</svg>

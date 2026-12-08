@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "specId": "S2-BRAND-004",
+    "title": "联合标识并列规则与合作方标志墙模板",
+    "version": "1.0.0",
+    "issueDate": "2026-12-08",
+    "platform": { "name": "汇屿空间", "latin": "HUIYU SPACE", "descriptor": "会员空间平台" },
+    "baseHeight": 64,
+    "x": 32,
+    "xNote": "1X = 平台标志视觉高度 H 的 1/2；H = 64px，故 1X = 32px（均为 1× 尺寸下的 px）",
+    "minPrintHeightMm": 8,
+    "minDigitalHeightPx": 16
+  },
+  "color": {
+    "ink900": "#121A2B",
+    "ink700": "#2B3548",
+    "ink500": "#5A6579",
+    "line200": "#C9D2E0",
+    "surface000": "#FFFFFF",
+    "surface050": "#F5F7FA",
+    "brand600": "#1F4FD1",
+    "rules": {
+      "dividerColor": "line200",
+      "dividerWidthPx": 1,
+      "dividerHeightRatio": 0.75,
+      "monoLogoColor": "ink700",
+      "wallSurface": "surface050",
+      "onDarkDivider": "rgba(255,255,255,0.24)"
+    }
+  },
+  "lockups": {
+    "horizontal": {
+      "code": "A",
+      "name": "横向并列（中间竖分隔线）",
+      "en": "Horizontal lockup with vertical divider",
+      "gapX": 1.0,
+      "dividerClearEachSideX": 0.484375,
+      "dividerHeightRatio": 0.75,
+      "dividerWidthPx": 1,
+      "baselineAlign": "optical-center",
+      "useCases": ["官网页脚", "PPT 封面", "活动背板", "邮件签名"],
+      "forbidden": ["两个以上合作方并列（改用标志墙）", "在分隔线上叠加装饰元素"]
+    },
+    "vertical": {
+      "code": "B",
+      "name": "上下排列（中间横分隔线）",
+      "en": "Stacked lockup with horizontal divider",
+      "gapX": 0.75,
+      "dividerWidthRatio": 0.5,
+      "dividerWidthPx": 1,
+      "align": "center",
+      "useCases": ["窄侧栏", "易拉宝竖版", "小程序头图"],
+      "forbidden": ["三层以上堆叠", "分隔线宽度超过上方标志宽度"]
+    },
+    "cobrand": {
+      "code": "C",
+      "name": "「×」联名",
+      "en": "Co-brand with multiplication sign",
+      "gapEachSideX": 0.75,
+      "signHeightRatio": 0.5,
+      "signColor": "ink500",
+      "useCases": ["联合活动", "联合出品内容", "联名权益卡"],
+      "forbidden": ["使用「+」「&」「·」代替「×」", "「×」使用品牌色或加大到超过 0.5H"]
+    },
+    "tier": {
+      "code": "D",
+      "name": "主办 / 协办 / 支持 三级排布",
+      "en": "Host / co-host / supporter tier lockup",
+      "tiers": [
+        { "key": "host", "label": "主办", "heightRatio": 1.0, "gapAfterX": 1.5 },
+        { "key": "cohost", "label": "协办", "heightRatio": 0.75, "gapAfterX": 1.0 },
+        { "key": "supporter", "label": "支持", "heightRatio": 0.625, "gapAfterX": 0 }
+      ],
+      "labelWidthPx": 48,
+      "labelGapX": 0.5,
+      "itemGapX": 1.0,
+      "labelSizePx": 13,
+      "useCases": ["活动海报", "会议背板", "新闻通稿图"],
+      "forbidden": ["主办方数量超过 2 个（超出改用「联合主办」并以 A 式并列）", "三级之外再增加「赞助」层级"]
+    }
+  },
+  "visualHeight": {
+    "method": "可见图形面积等大（ink-area equalization），而不是外框等宽",
+    "targetHeightPx": 64,
+    "targetDensity": 0.95,
+    "clamp": [0.8, 1.15],
+    "opticalBoost": { "circle": 1.04, "diamond": 1.04, "wordmark": 1.0 },
+    "steps": [
+      { "n": 1, "title": "量外框", "detail": "记录标志原始外框 w0×h0 与四边留白，剔除透明边距后得到有效框；留白超过有效框 15% 的一律先裁切。" },
+      { "n": 2, "title": "建等高辅助框", "detail": "以 H=64 画上、中、下三条参考线与左右 3H 的宽度边界，所有并列标志必须先放进这条高度带。" },
+      { "n": 3, "title": "算可见图形面积", "detail": "对标志做 2 值化，统计框内墨迹占比 ρ 与绝对墨迹面积 A；A 平台=0.51H²（实测 0.5106H²），作为唯一基准。" },
+      { "n": 4, "title": "求缩放系数", "detail": "s = √(A目标 / A标志)，A目标 = 0.95×A平台；s 限幅 0.80–1.15，显示高度 h = 64×s，写回标志资产表。" },
+      { "n": 5, "title": "光学复核", "detail": "圆形/菱形标志 ×1.04 补偿视觉面积；纯字标下移 1–2px；缩到 32px 复看可辨性；三项通过才锁定 h。" }
+    ]
+  },
+  "walls": [
+    { "count": 3, "name": "标志墙 / 3", "cols": 3, "rows": 1, "cellW": 320, "cellH": 160, "padding": 24, "gutter": 16, "maxLogoRatio": 0.70 },
+    { "count": 6, "name": "标志墙 / 6", "cols": 3, "rows": 2, "cellW": 320, "cellH": 160, "padding": 24, "gutter": 16, "maxLogoRatio": 0.70 },
+    { "count": 12, "name": "标志墙 / 12", "cols": 4, "rows": 3, "cellW": 240, "cellH": 120, "padding": 20, "gutter": 12, "maxLogoRatio": 0.66 },
+    { "count": 24, "name": "标志墙 / 24", "cols": 6, "rows": 4, "cellW": 160, "cellH": 80, "padding": 16, "gutter": 8, "maxLogoRatio": 0.62 }
+  ],
+  "wallRules": {
+    "monoTreatment": "所有合作方标志统一单色化为 ink700，100% 不透明，不保留渐变与投影",
+    "surface": "墙底统一 surface050；单元格本身无底色、无边框、无圆角",
+    "fit": "单元格内等比适配（contain），最大高度 = cellH×maxLogoRatio，最大宽度 = cellW−2×padding，永不拉伸",
+    "order": "按合作层级（主办→协办→支持→合作方）排序，同级按笔画数升序，避免视觉重量堆叠",
+    "countRule": "数量不在 3/6/12/24 时，向上取最近的模板，空位留空不补位、不放「虚位」框"
+  },
+  "nonCompliant": {
+    "triggers": [
+      { "key": "resolution", "label": "分辨率低", "rule": "印刷 <300dpi，或数字位图短边 <600px", "handling": "先索要矢量原件（AI/EPS/SVG/PDF）；仅有位图时按 4× 重采样 + 去噪，仍不达标则降级为文字名称" },
+      { "key": "background", "label": "背景不透明", "rule": "无 alpha 通道，或背景不是纯白/纯透明", "handling": "优先取官方透明版；无法取得时做精确去背并复查边缘 1px 无白边；含复杂背景（照片/渐变）的不做去背，直接降级" },
+      { "key": "aspect", "label": "比例极端", "rule": "宽高比 >5:1 或 <1:5，或内部留白占有效框 >40%", "handling": "裁切留白后重新等比适配；超长条标志改用「标志图形 + 文字名称」两行组合" }
+    ],
+    "flow": [
+      { "n": 1, "title": "收集", "actor": "品牌执行", "detail": "向合作方索要 AI/EPS/SVG 矢量件与官方单色版、反白版，登记来源与授权。" },
+      { "n": 2, "title": "检测", "actor": "品牌执行", "detail": "按三项触发条件逐项检测，任一不通过即进入修复分支，结果写入标志资产表。" },
+      { "n": 3, "title": "修复", "actor": "设计", "detail": "裁留白、去背、重采样、等比适配；修复后必须通过 32px 可辨性与 1px 无白边两项复查。" },
+      { "n": 4, "title": "降级替代", "actor": "设计", "detail": "修复不达标时按替代阶梯逐级下降，不得跳级、不得自绘对方标志。" },
+      { "n": 5, "title": "登记与告知", "actor": "品牌负责人", "detail": "登记问题类型、处理方式、批准人与日期；同一合作方连续两次不达标，后续物料默认走文字名称。" }
+    ],
+    "fallbackLadder": [
+      { "n": 1, "label": "官方单色版", "detail": "取合作方官方单色矢量，按 ink700 100% 使用" },
+      { "n": 2, "label": "官方反白版", "detail": "仅用于深色底，白色 100%，不得自定义颜色" },
+      { "n": 3, "label": "文字名称", "detail": "Noto Sans SC Medium 15px、字距 0、颜色 ink900；与「合作伙伴」标签同基线" },
+      { "n": 4, "label": "名称 + 统一角标", "detail": "文字名称 + 12px「合作伙伴」角标，用于标志墙单元格" },
+      { "n": 5, "label": "移除并重排", "detail": "从版面移除，重排不留空框、不放占位灰块" }
+    ]
+  },
+  "guardrails": {
+    "clearSpaceX": 1.5,
+    "minLockupHeightPx": 32,
+    "dividerNeverOnLockupEdge": true,
+    "tierMaxItemsPerRow": 4
+  }
+}

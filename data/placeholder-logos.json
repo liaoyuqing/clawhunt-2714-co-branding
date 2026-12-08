@@ -1,0 +1,31 @@
+{
+  "$note": "全部为虚构占位字标，仅用于联合标识规范演示；不对应任何真实企业。名称与图形均由本仓库生成，可自由替换。",
+  "platform": {
+    "id": "platform",
+    "name": "汇屿空间",
+    "latin": "HUIYU SPACE",
+    "kind": "platform",
+    "shape": "hu-bridge",
+    "weight": 600
+  },
+  "logos": [
+    {"id": "l01", "name": "示例科技", "latin": "SHILI TECH", "kind": "host", "shape": "bars", "weight": 600},
+    {"id": "l02", "name": "示例资本", "latin": "SHILI CAPITAL", "kind": "host", "shape": "diamond", "weight": 500},
+    {"id": "l03", "name": "星桥数据", "latin": "STARBRIDGE", "kind": "cohost", "shape": "rings", "weight": 500},
+    {"id": "l04", "name": "蓝湾实业", "latin": "BLUEBAY", "kind": "cohost", "shape": "hex", "weight": 600},
+    {"id": "l05", "name": "云杉咨询", "latin": "YUNSHAN", "kind": "cohost", "shape": "chevrons", "weight": 500},
+    {"id": "l06", "name": "拓远物流", "latin": "TUOYUAN", "kind": "supporter", "shape": "brackets", "weight": 600},
+    {"id": "l07", "name": "明澜传媒", "latin": "MINGLAN", "kind": "supporter", "shape": "arc", "weight": 500},
+    {"id": "l08", "name": "恒穗农业", "latin": "HENGSUI", "kind": "supporter", "shape": "grid", "weight": 500},
+    {"id": "l09", "name": "北辰医疗", "latin": "BEICHEN", "kind": "partner", "shape": "triangles", "weight": 500},
+    {"id": "l10", "name": "澄合教育", "latin": "CHENGHE", "kind": "partner", "shape": "blocks", "weight": 500},
+    {"id": "l11", "name": "屿见文旅", "latin": "YUJIAN", "kind": "partner", "shape": "wave", "weight": 500},
+    {"id": "l12", "name": "森野食品", "latin": "SENYE", "kind": "partner", "shape": "leaf", "weight": 500},
+    {"id": "l13", "name": "拓朴能源", "latin": "TUOPU", "kind": "partner", "shape": "bolt", "weight": 600},
+    {"id": "l14", "name": "汇川智造", "latin": "HUICHUAN", "kind": "partner", "shape": "cog", "weight": 500},
+    {"id": "l15", "name": "青禾生物", "latin": "QINGHE", "kind": "partner", "shape": "sprout", "weight": 500},
+    {"id": "l16", "name": "有余金融", "latin": "YOUYU", "kind": "partner", "shape": "coin", "weight": 600},
+    {"id": "l17", "name": "白鹭设计", "latin": "BAILU", "kind": "partner", "shape": "feather", "weight": 500},
+    {"id": "l18", "name": "三川零售", "latin": "SANCHUAN", "kind": "partner", "shape": "stack", "weight": 600}
+  ]
+}

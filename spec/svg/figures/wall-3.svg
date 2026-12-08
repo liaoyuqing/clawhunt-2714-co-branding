@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="176" viewBox="0 0 1008 176">
+<rect x="0" y="0" width="1008" height="176" fill="#FFFFFF"/>
+<rect x="8" y="8" width="992" height="160" fill="#F5F7FA"/>
+  <rect x="8" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="8.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <rect x="41.28" y="73.343" width="16.489" height="49.468" rx="4.58" fill="#2B3548"/>
+  <rect x="69.678" y="51.357" width="16.489" height="71.454" rx="4.58" fill="#2B3548"/>
+  <rect x="98.077" y="64.182" width="16.489" height="58.629" rx="4.58" fill="#2B3548"/>
+  <text x="142.049" y="96.226" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.307" font-weight="600" fill="#2B3548" text-anchor="start" letter-spacing="0.403">示例科技</text>
+  <text x="142.049" y="119.197" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.451" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.916">SHILI TECH</text>
+  <rect x="344" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="344.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <polygon points="413.699,45.571 443.215,88 413.699,88" fill="#2B3548"/>
+  <polygon points="413.699,130.429 384.183,88 413.699,88" fill="#2B3548"/>
+  <polygon points="413.699,45.571 413.699,88 384.183,88" fill="#2B3548"/>
+  <polygon points="443.215,88 413.699,130.429 413.699,88" fill="#2B3548"/>
+  <text x="476.42" y="96.283" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.584" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.406">示例资本</text>
+  <text x="476.42" y="119.411" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.53" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.922">SHILI CAPITAL</text>
+  <rect x="680" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="680.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <circle cx="751.735" cy="88" r="36.733" fill="none" stroke="#2B3548" stroke-width="10.102"/>
+  <circle cx="751.735" cy="88" r="19.285" fill="none" stroke="#2B3548" stroke-width="9.183"/>
+  <circle cx="751.735" cy="88" r="5.969" fill="#2B3548"/>
+  <text x="814.182" y="96.247" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.407" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.404">星桥数据</text>
+  <text x="814.182" y="119.274" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.479" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.918">STARBRIDGE</text>
+</svg>

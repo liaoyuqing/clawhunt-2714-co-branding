@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="165" viewBox="0 0 216 165">
+<rect x="0" y="0" width="216" height="165" fill="#FFFFFF"/>
+<rect x="19.12" y="14" width="12.8" height="48.64" rx="4.48" fill="#121A2B"/>
+  <rect x="60.08" y="14" width="12.8" height="48.64" rx="4.48" fill="#121A2B"/>
+  <rect x="31.92" y="34.48" width="28.16" height="8.96" fill="#121A2B"/>
+  <text x="89.52" y="44.067" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="28.16" font-weight="600" fill="#121A2B" text-anchor="start" letter-spacing="0.282">汇屿空间</text>
+  <text x="89.52" y="60.115" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="500" fill="#121A2B" text-anchor="start" letter-spacing="0.64">HUIYU SPACE</text>
+  <rect x="14" y="81.82" width="93.76" height="1" fill="#C9D2E0"/>
+  <circle cx="45.427" cy="125.747" r="25.142" fill="none" stroke="#121A2B" stroke-width="6.914"/>
+  <circle cx="45.427" cy="125.747" r="13.199" fill="none" stroke="#121A2B" stroke-width="6.285"/>
+  <circle cx="45.427" cy="125.747" r="4.086" fill="#121A2B"/>
+  <text x="88.168" y="131.392" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="27.656" font-weight="500" fill="#121A2B" text-anchor="start" letter-spacing="0.277">星桥数据</text>
+  <text x="88.168" y="147.152" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="7.857" font-weight="500" fill="#121A2B" text-anchor="start" letter-spacing="0.629">STARBRIDGE</text>
+</svg>

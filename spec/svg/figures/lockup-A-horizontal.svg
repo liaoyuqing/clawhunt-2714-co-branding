@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="529" height="188" viewBox="0 0 529 188">
+<rect x="0" y="0" width="529" height="188" fill="#FFFFFF"/>
+<rect x="14" y="14" width="501.386" height="160" fill="none" stroke="#C9D2E0" stroke-width="1" stroke-dasharray="5 5"/>
+  <rect x="67.12" y="69.68" width="12.8" height="48.64" rx="4.48" fill="#121A2B"/>
+  <rect x="108.08" y="69.68" width="12.8" height="48.64" rx="4.48" fill="#121A2B"/>
+  <rect x="79.92" y="90.16" width="28.16" height="8.96" fill="#121A2B"/>
+  <text x="137.52" y="99.747" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="28.16" font-weight="600" fill="#121A2B" text-anchor="start" letter-spacing="0.282">汇屿空间</text>
+  <text x="137.52" y="115.795" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="500" fill="#121A2B" text-anchor="start" letter-spacing="0.64">HUIYU SPACE</text>
+  <rect x="265.02" y="70" width="1" height="48" fill="#C9D2E0"/>
+  <rect x="286.528" y="83.984" width="11.268" height="33.803" rx="3.13" fill="#121A2B"/>
+  <rect x="305.933" y="68.961" width="11.268" height="48.827" rx="3.13" fill="#121A2B"/>
+  <rect x="325.339" y="77.724" width="11.268" height="40.063" rx="3.13" fill="#121A2B"/>
+  <text x="355.386" y="99.621" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="27.543" font-weight="600" fill="#121A2B" text-anchor="start" letter-spacing="0.275">示例科技</text>
+  <text x="355.386" y="115.318" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="7.825" font-weight="500" fill="#121A2B" text-anchor="start" letter-spacing="0.626">SHILI TECH</text>
+</svg>

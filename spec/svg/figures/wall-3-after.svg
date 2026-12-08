@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="176" viewBox="0 0 1008 176">
+<rect x="0" y="0" width="1008" height="176" fill="#FFFFFF"/>
+<rect x="8" y="8" width="992" height="160" fill="#F5F7FA"/>
+  <rect x="8" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="8.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <path d="M 47.875 106.389 A 36.777 36.777 0 1 1 111.575 106.389" fill="none" stroke="#2B3548" stroke-width="11.033" stroke-linecap="round"/>
+  <polyline points="53.981,113.744 79.725,88 105.469,62.256" fill="none" stroke="#2B3548" stroke-width="11.033" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="142.247" y="96.257" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="40.455" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.405">森野食品</text>
+  <text x="142.247" y="119.311" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.493" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.919">SENYE</text>
+  <rect x="344" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="344.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <polygon points="419.198,45.041 383.71,93.603 407.992,93.603 404.256,130.959 443.48,78.661 417.331,78.661" fill="#2B3548"/>
+  <polygon points="383.71,93.603 407.992,93.603 404.256,130.959 394.917,114.149" fill="#2B3548"/>
+  <text x="477.1" y="96.386" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="41.091" font-weight="600" fill="#2B3548" text-anchor="start" letter-spacing="0.411">拓朴能源</text>
+  <text x="477.1" y="119.804" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.674" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.934">TUOPU</text>
+  <rect x="680" y="8" width="320" height="160" fill="#FFFFFF"/>
+  <rect x="680.5" y="8.5" width="319" height="159" fill="none" stroke="#DFE5EF" stroke-width="1"/>
+  <polygon points="790.698,88 778.658,117.067 749.592,129.106 720.525,117.067 708.486,88 720.525,58.933 749.592,46.894 778.658,58.933" fill="#2B3548"/>
+  <circle cx="749.592" cy="88" r="28.027" fill="none" stroke="#FFFFFF" stroke-width="9.342"/>
+  <circle cx="749.592" cy="88" r="11.211" fill="#FFFFFF"/>
+  <circle cx="749.592" cy="88" r="11.211" fill="none" stroke="#2B3548" stroke-width="6.54"/>
+  <text x="813.12" y="96.389" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="41.106" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.411">汇川智造</text>
+  <text x="813.12" y="119.815" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11.678" font-weight="500" fill="#2B3548" text-anchor="start" letter-spacing="0.934">HUICHUAN</text>
+</svg>

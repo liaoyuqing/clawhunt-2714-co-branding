@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1123" height="793" viewBox="0 0 1123 793">
+<rect x="0" y="0" width="1123" height="793" fill="#FFFFFF"/>
+<text x="56" y="40" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="500" fill="#5A6579" text-anchor="start" letter-spacing="0.06">品牌规范 · 04 联合标识</text>
+  <text x="56" y="74" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#121A2B" text-anchor="start">不规范标志处理</text>
+  <text x="1067" y="40" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9" font-weight="400" fill="#5A6579" text-anchor="end">v1.0.0 · 2026-12-08</text>
+  <polyline points="56,92 1067,92" fill="none" stroke="#C9D2E0" stroke-width="1" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="56" y="766" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="start">汇屿空间 · 会员空间平台  品牌规范  S2-BRAND-004</text>
+  <text x="1067" y="766" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="end">04 联合标识  ·  9 / 10</text>
+  <rect x="56" y="131" width="3" height="16" fill="#1F4FD1"/>
+  <text x="68" y="143" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#121A2B" text-anchor="start">对方标志不规范时的处理流程</text>
+  <text x="251" y="143" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#5A6579" text-anchor="start">检测 → 修复 → 降级 → 登记</text>
+  <rect x="56" y="164" width="322" height="132" fill="#FFFFFF" stroke="#C9D2E0" stroke-width="1" rx="10"/>
+  <rect x="74" y="188" width="3" height="14" fill="#1F4FD1"/>
+  <text x="84" y="200" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11" font-weight="600" fill="#121A2B" text-anchor="start">分辨率低</text>
+  <text x="74" y="224" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#2B3548" text-anchor="start">判定：印刷 &lt;300dpi，或数字位图短边 &lt;600px</text>
+  <text x="74" y="242" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="start">处理：</text>
+  <text x="102" y="242" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.3" font-weight="400" fill="#2B3548" text-anchor="start">先索要矢量原件（AI/EPS/SVG/PDF）；仅有位图时按 4× 重采样 + 去噪，仍</text>
+  <text x="102" y="256" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.3" font-weight="400" fill="#2B3548" text-anchor="start">不达标则降级为文字名称</text>
+  <rect x="396" y="164" width="322" height="132" fill="#FFFFFF" stroke="#C9D2E0" stroke-width="1" rx="10"/>
+  <rect x="414" y="188" width="3" height="14" fill="#1F4FD1"/>
+  <text x="424" y="200" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11" font-weight="600" fill="#121A2B" text-anchor="start">背景不透明</text>
+  <text x="414" y="224" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#2B3548" text-anchor="start">判定：无 alpha 通道，或背景不是纯白/纯透明</text>
+  <text x="414" y="242" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="start">处理：</text>
+  <text x="442" y="242" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.3" font-weight="400" fill="#2B3548" text-anchor="start">优先取官方透明版；无法取得时做精确去背并复查边缘 1px 无白边；含复杂背</text>
+  <text x="442" y="256" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.3" font-weight="400" fill="#2B3548" text-anchor="start">景（照片/渐变）的不做去背，直接降级</text>
+  <rect x="736" y="164" width="322" height="132" fill="#FFFFFF" stroke="#C9D2E0" stroke-width="1" rx="10"/>
+  <rect x="754" y="188" width="3" height="14" fill="#1F4FD1"/>
+  <text x="764" y="200" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="11" font-weight="600" fill="#121A2B" text-anchor="start">比例极端</text>
+  <text x="754" y="224" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#2B3548" text-anchor="start">判定：宽高比 &gt;5:1 或 &lt;1:5，或内部留白占有效框 &gt;40%</text>
+  <text x="754" y="242" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="start">处理：</text>
+  <text x="782" y="242" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.3" font-weight="400" fill="#2B3548" text-anchor="start">裁切留白后重新等比适配；超长条标志改用「标志图形 + 文字名称」两行组</text>
+  <text x="782" y="256" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.3" font-weight="400" fill="#2B3548" text-anchor="start">合</text>
+  <rect x="56" y="330" width="184" height="92" rx="8" fill="#F5F7FA"/>
+  <circle cx="74" cy="350" r="10" fill="#121A2B"/>
+  <text x="74" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="90" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#121A2B" text-anchor="start">收集</text>
+  <text x="70" y="376" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#5A6579" text-anchor="start">执行：品牌执行</text>
+  <text x="70" y="392" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">向合作方索要 AI/EPS/SVG 矢量件与</text>
+  <text x="70" y="404" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">官方单色版、反白版，登记来源与授权。</text>
+  <polygon points="241,370 251,376 241,382" fill="#C9D2E0"/>
+  <rect x="252" y="330" width="184" height="92" rx="8" fill="#F5F7FA"/>
+  <circle cx="270" cy="350" r="10" fill="#121A2B"/>
+  <text x="270" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="286" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#121A2B" text-anchor="start">检测</text>
+  <text x="266" y="376" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#5A6579" text-anchor="start">执行：品牌执行</text>
+  <text x="266" y="392" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">按三项触发条件逐项检测，任一不通过即进入修复</text>
+  <text x="266" y="404" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">分支，结果写入标志资产表。</text>
+  <polygon points="437,370 447,376 437,382" fill="#C9D2E0"/>
+  <rect x="448" y="330" width="184" height="92" rx="8" fill="#F5F7FA"/>
+  <circle cx="466" cy="350" r="10" fill="#121A2B"/>
+  <text x="466" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="482" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#121A2B" text-anchor="start">修复</text>
+  <text x="462" y="376" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#5A6579" text-anchor="start">执行：设计</text>
+  <text x="462" y="392" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">裁留白、去背、重采样、等比适配；修复后必须通</text>
+  <text x="462" y="404" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">过 32px 可辨性与 1px 无白边两项复</text>
+  <text x="462" y="416" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">查。</text>
+  <polygon points="633,370 643,376 633,382" fill="#C9D2E0"/>
+  <rect x="644" y="330" width="184" height="92" rx="8" fill="#F5F7FA"/>
+  <circle cx="662" cy="350" r="10" fill="#121A2B"/>
+  <text x="662" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="678" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#121A2B" text-anchor="start">降级替代</text>
+  <text x="658" y="376" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#5A6579" text-anchor="start">执行：设计</text>
+  <text x="658" y="392" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">修复不达标时按替代阶梯逐级下降，不得跳级、不</text>
+  <text x="658" y="404" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">得自绘对方标志。</text>
+  <polygon points="829,370 839,376 829,382" fill="#C9D2E0"/>
+  <rect x="840" y="330" width="184" height="92" rx="8" fill="#F5F7FA"/>
+  <circle cx="858" cy="350" r="10" fill="#121A2B"/>
+  <text x="858" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="874" y="354" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#121A2B" text-anchor="start">登记与告知</text>
+  <text x="854" y="376" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#5A6579" text-anchor="start">执行：品牌负责人</text>
+  <text x="854" y="392" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">登记问题类型、处理方式、批准人与日期；同一合</text>
+  <text x="854" y="404" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#2B3548" text-anchor="start">作方连续两次不达标，后续物料默认走文字名称。</text>
+  <text x="56" y="466" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="10" font-weight="600" fill="#121A2B" text-anchor="start">修复不达标时的替代阶梯（逐级下降，不得跳级、不得自绘对方标志）</text>
+  <rect x="56" y="484" width="660" height="36" rx="6" fill="#FFFFFF"/>
+  <polyline points="56,520 716,520" fill="none" stroke="#C9D2E0" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="66" y="506" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9" font-weight="600" fill="#1F4FD1" text-anchor="start">1</text>
+  <text x="86" y="506" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="500" fill="#121A2B" text-anchor="start">官方单色版</text>
+  <text x="206" y="506" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#2B3548" text-anchor="start">取合作方官方单色矢量，按 ink700 100% 使用</text>
+  <rect x="56" y="528" width="660" height="36" rx="6" fill="#FFFFFF"/>
+  <polyline points="56,564 716,564" fill="none" stroke="#C9D2E0" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="66" y="550" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9" font-weight="600" fill="#1F4FD1" text-anchor="start">2</text>
+  <text x="86" y="550" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="500" fill="#121A2B" text-anchor="start">官方反白版</text>
+  <text x="206" y="550" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#2B3548" text-anchor="start">仅用于深色底，白色 100%，不得自定义颜色</text>
+  <rect x="56" y="572" width="660" height="36" rx="6" fill="#FFFFFF"/>
+  <polyline points="56,608 716,608" fill="none" stroke="#C9D2E0" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="66" y="594" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9" font-weight="600" fill="#1F4FD1" text-anchor="start">3</text>
+  <text x="86" y="594" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="500" fill="#121A2B" text-anchor="start">文字名称</text>
+  <text x="206" y="594" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#2B3548" text-anchor="start">Noto Sans SC Medium 15px、字距 0、颜色 ink900；与「合作伙伴」标签同基线</text>
+  <rect x="56" y="616" width="660" height="36" rx="6" fill="#FFFFFF"/>
+  <polyline points="56,652 716,652" fill="none" stroke="#C9D2E0" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="66" y="638" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9" font-weight="600" fill="#1F4FD1" text-anchor="start">4</text>
+  <text x="86" y="638" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="500" fill="#121A2B" text-anchor="start">名称 + 统一角标</text>
+  <text x="206" y="638" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#2B3548" text-anchor="start">文字名称 + 12px「合作伙伴」角标，用于标志墙单元格</text>
+  <rect x="56" y="660" width="660" height="36" rx="6" fill="#FFFFFF"/>
+  <polyline points="56,696 716,696" fill="none" stroke="#C9D2E0" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="66" y="682" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9" font-weight="600" fill="#1F4FD1" text-anchor="start">5</text>
+  <text x="86" y="682" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="500" fill="#121A2B" text-anchor="start">移除并重排</text>
+  <text x="206" y="682" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#2B3548" text-anchor="start">从版面移除，重排不留空框、不放占位灰块</text>
+  <rect x="746" y="484" width="321" height="128" rx="10" fill="#F5F7FA"/>
+  <text x="764" y="506" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.8" font-weight="500" fill="#5A6579" text-anchor="start">第 3 级「文字名称」的落地样式</text>
+  <text x="764" y="540" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="15" font-weight="500" fill="#121A2B" text-anchor="start">北辰医疗</text>
+  <text x="764" y="562" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#5A6579" text-anchor="start">Noto Sans SC Medium · 15px · 字距 0</text>
+  <rect x="764" y="574" width="92" height="18" rx="4" fill="#EEF1F6"/>
+  <text x="772" y="587" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="7.5" font-weight="500" fill="#2B3548" text-anchor="start">合作伙伴</text>
+  <text x="764" y="606" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8" font-weight="400" fill="#5A6579" text-anchor="start">用于标志墙单元格与署名行，与图形标志同基线。</text>
+  <text x="56" y="716" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="400" fill="#5A6579" text-anchor="start">登记表字段：合作方 / 问题类型 / 来源文件 / 处理方式 / 批准人 / 日期 / 复查结果。</text>
+</svg>

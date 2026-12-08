@@ -1,0 +1,16 @@
+{
+  "name": "2714 Co-branding Spec Builder",
+  "id": "clawhunt-2714-co-branding-spec-builder",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ],
+    "reasoning": "插件不访问网络，全部数据内联在 code.js 中"
+  }
+}
