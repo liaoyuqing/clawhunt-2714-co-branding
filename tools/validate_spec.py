@@ -148,6 +148,28 @@ def main():
               and m["editorType"] == ["figma"] and m["networkAccess"]["allowedDomains"] == ["none"])
     check("Figma 插件可导入（manifest + 内联数据）", ok, "code.js %d KB" % (code.stat().st_size // 1024))
 
+    # 7 标志墙替换稳定性证据（out/evidence/swap）
+    import make_swap_evidence as EV
+    ctx2 = L.Ctx()
+    diffs = []
+    for n in EV.COUNTS:
+        m = EV.measure(ctx2, n)
+        diffs.append((n, m["geom_diff"], m["font_diff"], m["assert_ok"]))
+    check("四套替换证据几何差异为 0（重算）",
+          all(d == 0 and f == 0 and ok for _, d, f, ok in diffs),
+          " ".join("%d格:d%d/f%d" % (n, d, f) for n, d, f, _ in diffs))
+    swap = ROOT / "out" / "evidence" / "swap"
+    need = ["%d-%s.png" % (n, k) for n in EV.COUNTS for k in ("before", "after", "compare")]
+    need += ["%d.md" % n for n in EV.COUNTS]
+    missing = [f for f in need if not (swap / f).exists()
+               or (swap / f).stat().st_size < (8192 if f.endswith(".png") else 512)]
+    check("替换证据文件齐备（12 图 + 4 报告）", not missing,
+          "缺失：%s" % ",".join(missing) if missing else "%d 个文件" % len(need))
+    md_ok = all("逐格几何差异：0" in (swap / ("%d.md" % n)).read_text(encoding="utf-8")
+                and "断言：通过" in (swap / ("%d.md" % n)).read_text(encoding="utf-8")
+                for n in EV.COUNTS if (swap / ("%d.md" % n)).exists())
+    check("证据报告写明 diff=0 且断言通过", md_ok, "4 份 md")
+
     notice = ROOT / "NOTICE-fonts.md"
     check("字体许可已登记", notice.exists() and "OFL" in notice.read_text(encoding="utf-8"), "NOTICE-fonts.md")
     check("只用本机/开源字体", "C:\\Windows\\Fonts" in (ROOT / "tools" / "spec_lib.py").read_text(encoding="utf-8"),

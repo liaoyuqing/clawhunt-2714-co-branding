@@ -15,6 +15,7 @@
 | `data/brand-spec.json` | 唯一参数源：H、X、间距、网格、限幅 |
 | `data/placeholder-logos.json` | 18 个虚构合作方 + 1 个虚构平台标志的构造数据 |
 | `data/visual-height-report.json` | 视觉等高实测表（面积、ρ、s、显示高度） |
+| `out/evidence/swap/*` | 四套标志墙的替换前后对比证据：每套 before / after / compare 三张 PNG + 一份逐格几何报告 |
 | `tools/` | 生成与自检脚本（纯 Python 3.11 + Pillow） |
 
 ## 快速开始
@@ -22,9 +23,10 @@
 ```powershell
 cd repo
 python tools/build.py            # 重新生成 SVG / PDF / 插件 / 报告
-python tools/validate_spec.py    # 26 项自检，全 PASS 才返回 0
+python tools/validate_spec.py    # 29 项自检，全 PASS 才返回 0（tools/verify.py 等价）
 python tools/visual_height.py --check   # 复算 18 个标志的等高系数
 python tools/screenshots.py      # 另存 14 张 PNG 预览
+python tools/make_swap_evidence.py      # 生成 3/6/12/24 四套替换前后证据与逐格报告
 ```
 
 实测（Python 3.11 / Pillow / Microsoft Edge 无头打印）：
@@ -35,7 +37,9 @@ PASS 1X 定义 = H/2                                    X=32 H/2=32.0
 PASS 并列间距均为 X 的倍数                                   A 1X / B 0.75X / C 0.75X
 PASS 分隔线 1px 内含于 1X 净距（两侧各 15.5px）                  两侧 15.5px + 线 1px = 1X
 ...
-26 项检查，通过 26 项，失败 0 项
+PASS 四套替换证据几何差异为 0（重算）                    3格:d0/f0 6格:d0/f0 12格:d0/f0 24格:d0/f0
+PASS 替换证据文件齐备（12 图 + 4 报告）                 16 个文件
+29 项检查，通过 29 项，失败 0 项
 
 $ python tools/visual_height.py --check
 目标高度 H = 64px · 基准面积 A平台 = 2091.5 · 目标密度 0.95 · 限幅 0.80–1.15
@@ -54,6 +58,22 @@ $ python tools/visual_height.py --check
 | D 三级 | 1 : 0.75 : 0.625 | 主办 / 协办 / 支持，行间 1.5X、1X，层级标签左对齐固定宽度 |
 | 安全边距 | 1.5X = 48px | 锁合体四周最小留白 |
 | 视觉等高 | s = √(A目标 / A标志) | A目标 = 0.95 × A平台，s 限幅 0.80–1.15 |
+
+## 标志墙替换稳定性证据
+
+`out/evidence/swap/` 下是四套模板的「替换前 / 替换后」成对证据，回答同一个问题：换掉合作方之后，网格还在不在。
+
+| 套数 | 替换前（A 组） | 替换后（B 组） | 证据 |
+| --- | --- | --- | --- |
+| 3 | 占位清单原名 3 个 | 2 / 11 / 6 字变体 | `3-before.png`、`3-after.png`、`3-compare.png`、`3.md` |
+| 6 | 原名 6 个 | 2 / 11 / 6 字变体 | `6-*.png`、`6.md` |
+| 12 | 原名 12 个 | 2 / 11 / 6 字变体 | `12-*.png`、`12.md` |
+| 24 | 原名 18 个（余 6 格留空） | 2 / 11 / 6 字变体 | `24-*.png`、`24.md` |
+
+- **怎么证明没变**：单元格矩形不是「按设计稿写死」，而是渲染完从图元里反查（`extract_cells`），A / B 两组逐格比对 x / y / w / h，差异必须为 0；字号按模板固定（标志高 = 0.34 × 单元格高，中文 0.44 × 标志高），与名称长度无关，font_diff 也必须为 0。
+- **超长名字怎么办**：B 组特意混入 10–11 字的长名，四套分别有 1 / 2 / 4 / 6 个单元格触发省略号——只截字加「…」，不缩字号、不改格位。
+- **compare 图**：左右并排，红框标出每个单元格边界（左实线、右虚线），底部写明网格 / 单元格 / 内边距 / 间距 / 字号均未改变。
+- 机器断言在 `python tools/validate_spec.py` 里重算一遍，报告里的 `逐格几何差异：0` 与 `断言：通过` 也会被校验。
 
 ## 在 Figma 里使用
 
