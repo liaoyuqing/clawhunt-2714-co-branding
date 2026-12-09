@@ -22,3 +22,16 @@ page_title = Figma
 og_title = Figma
 og_description = Created with Figma
 note = oEmbed thumbnail_url 返回 450x450 WebP 但渲染为空白（Figma 端缩略图未生成），故未入库；文件自身缩略图见 fig-extract/thumbnail.png（由 .fig 解包得到，可见画布内容）。
+--- anonymous GitHub raw check (no auth, no cookies) ---
+repo_api = https://api.github.com/repos/liaoyuqing/clawhunt-2714-co-branding
+repo_private = False
+default_branch = main
+raw_fig = https://raw.githubusercontent.com/liaoyuqing/clawhunt-2714-co-branding/main/figma/2714-co-branding.fig
+raw_fig_http = 200
+raw_fig_bytes = 372424
+raw_fig_sha256 = 028b3b567e2ec7280a125debbe8b6dba913e74e8d40fd7b8cb6099bc726a0322
+raw_readme_http = 200
+raw_acceptance_http = 200 (docs/checks/acceptance.md)
+raw_swap_png_http = 200 (out/evidence/figma/swap-3-before.png)
+measured_at_utc = 
+2026-12-09T11:18:14Z
