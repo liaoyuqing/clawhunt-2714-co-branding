@@ -6,7 +6,21 @@ figma/
   code.js           # 构建产物：源码 + 内联数据，直接导入运行
   src/plugin.js     # 源码模板，DATA 处为 /*__SPEC_DATA__*/ 占位符
   plugin-data.json  # 内联进 code.js 的那份数据，便于核对
+  2714-co-branding.fig  # Figma 源文件（本插件在 Figma 里生成页面后 Save local copy 导出）
+  swap-demo/        # AC2 组件实例级替换取证插件（manifest.json + code.js）
 ```
+
+## 已交付的 Figma 文件（返修轮 1）
+
+| 项 | 值 |
+| --- | --- |
+| 在线文件 | https://www.figma.com/design/7BZ1QOkJCp4lqFZsTN1agh/2714-Co-branding-Spec-Builder （Anyone with the link → **can view**，匿名可看） |
+| 页内定位 | 页面「04 联合标识」，页面 node-id `1:2` |
+| 源文件 | `figma/2714-co-branding.fig`，372,424 B，sha256 `028b3b567e2ec7280a125debbe8b6dba913e74e8d40fd7b8cb6099bc726a0322` |
+| 匿名验证 | `out/evidence/figma/figma-anon-verify.txt`（oEmbed HTTP 200 + 标题 / key）、`oembed.json` |
+| 实例级替换截图 | `out/evidence/figma/swap-{3,12}-{before,after}.png`，说明见 `out/evidence/figma/README.md` |
+
+生成方式：本机 Figma 桌面版新建 design file（`2714 Co-branding Spec Builder`）→ 运行本插件 → `Share → Anyone with the link → can view` 取链接 → `File → Save local copy…` 导出 `.fig`。
 
 ## 导入步骤
 
@@ -41,8 +55,14 @@ python tools/build.py   # 重新内联数据，覆盖 code.js
 node --check figma/code.js
 ```
 
-## 本机环境边界（如实说明）
+## 本机环境（v1 的结论已作废）
 
-出单机装有 Figma 桌面版（`%LOCALAPPDATA%\Figma\Figma.exe`，已登录可打开历史文件），但本次交付会话的键盘输入无法送达 Figma 画布：`SetForegroundWindow` / `AppActivate` 返回成功，`SendKeys` 与 `keybd_event` 送出的按键只引起系统「NUM LOCK OFF」气泡，画布无响应；鼠标点击有效（点击后出现内存指示气泡）。因此无法完成「Quick Actions → Import plugin from manifest」这一步，也就没有生成真实的 Figma 文件、`.fig` 导出或共享链接。
+v1 曾把这个插件写成「本机无法交付 Figma」的替代方案，理由是「键盘输入送不进画布」。返修轮 1 复核后确认该判断有误：键确实能送达，是**中文输入法**吃掉了空格和字母（键入 `2714 Co-branding Spec Builder` 会掉成 `Co-brandingSpecBuilder`，且会弹出候选窗）。改用剪贴板粘贴（`Set-Clipboard` + `Ctrl+V`）后输入完全正常，配合 `Ctrl+/` Quick Actions 即可运行插件；本机 Figma 桌面版（`%LOCALAPPDATA%\Figma\Figma.exe`，app-126.12.8，已登录）成功生成了页面并导出了 `.fig`。
 
-替代交付：本插件 + `spec/` 下全部矢量与位图规范页。在有键盘输入的机器上，导入并运行约需 1 分钟即可得到同样内容的 Figma 页面。
+同时修掉一个真实缺陷：插件在 `documentAccess: "dynamic-page"` 下用 `figma.currentPage = page` 会直接抛错——
+
+```
+生成失败：in set_current_page: Cannot call with documentAccess: dynamic-page. Use figma.setCurrentPageAsync instead.
+```
+
+`src/plugin.js` 已改为「按名查页 → 没有才 `createPage` → `await figma.setCurrentPageAsync(page)` → 清空子节点」的幂等写法，`code.js` 由 `python tools/build.py` 重新内联生成（`node --check` 通过）。

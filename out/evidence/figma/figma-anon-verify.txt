@@ -1,0 +1,24 @@
+ANONYMOUS ACCESS VERIFICATION (no cookies, no Authorization header)
+captured_at_utc = 2026-12-09T11:03:24Z
+oembed_endpoint = https://www.figma.com/api/oembed?url=https%3A%2F%2Fwww.figma.com%2Fdesign%2F7BZ1QOkJCp4lqFZsTN1agh%2F2714-Co-branding-Spec-Builder
+target_url      = https://www.figma.com/design/7BZ1QOkJCp4lqFZsTN1agh/2714-Co-branding-Spec-Builder
+http_status     = 200
+elapsed_ms      = 2362
+content_type    = application/json; charset=utf-8
+--- oembed response body ---
+{"version":"1.0","type":"rich","title":"2714 Co-branding Spec Builder","key":"7BZ1QOkJCp4lqFZsTN1agh","url":"https://www.figma.com/design/7BZ1QOkJCp4lqFZsTN1agh/2714-Co-branding-Spec-Builder?","provider_name":"Figma","provider_url":"https://www.figma.com","cache_age":3600,"width":800,"height":450,"html":"<iframe style=\"border: none;\" height=\"450\" width=\"800\" src=\"https:&#47;&#47;embed.figma.com&#47;design&#47;7BZ1QOkJCp4lqFZsTN1agh&#47;2714-Co-branding-Spec-Builder?embed-host=oembed&amp;page-selector=1&amp;theme=light\"></iframe>","thumbnail_url":"https://api-cdn.figma.com/resize/thumbnails/251cf77d-8a82-412f-b72b-fd26cafc1236?expiration=1797206400&signature=a4d2c4e1249ff6e532c5b64f6749bb7f508fbf78d69798c8c4d85a74172d9ae1&height=450&bucket=figma-alpha","thumbnail_height":450,"thumbnail_width":450}
+--- thumbnail fetch (anonymous) ---
+thumbnail_url_http=200
+thumbnail_url_elapsed_ms=1528
+thumbnail_file=(未入库：450x450 WebP 渲染为空白)
+thumbnail_bytes=1178
+
+
+--- anonymous page fetch (no cookies) ---
+page_url = https://www.figma.com/design/7BZ1QOkJCp4lqFZsTN1agh/2714-Co-branding-Spec-Builder
+captured_at_utc = 2026-12-09T11:07:25Z
+http_status = 200
+page_title = Figma
+og_title = Figma
+og_description = Created with Figma
+note = oEmbed thumbnail_url 返回 450x450 WebP 但渲染为空白（Figma 端缩略图未生成），故未入库；文件自身缩略图见 fig-extract/thumbnail.png（由 .fig 解包得到，可见画布内容）。

@@ -12,6 +12,9 @@
 | `spec/screenshots/*.png` | 同上内容的位图预览，便于直接贴进邮件/文档 |
 | `spec/spec-page.html` | 规范页的打印宿主页（PDF 由它经 Edge 无头打印而来） |
 | `figma/manifest.json` + `figma/code.js` | 可导入 Figma 的本地插件，运行即生成「04 联合标识」页面 |
+| [在线 Figma 文件](https://www.figma.com/design/7BZ1QOkJCp4lqFZsTN1agh/2714-Co-branding-Spec-Builder) | 真实设计文件（页面「04 联合标识」），共享权限 Anyone with the link → **can view** |
+| `figma/2714-co-branding.fig` | Figma 源文件，`File → Save local copy…` 导出，372,424 B，sha256 `028b3b567e2ec7280a125debbe8b6dba913e74e8d40fd7b8cb6099bc726a0322` |
+| `out/evidence/figma/*` | 在线文件与 `.fig` 的匿名访问验证输出、组件实例级替换截图（3 / 12 两档） |
 | `data/brand-spec.json` | 唯一参数源：H、X、间距、网格、限幅 |
 | `data/placeholder-logos.json` | 18 个虚构合作方 + 1 个虚构平台标志的构造数据 |
 | `data/visual-height-report.json` | 视觉等高实测表（面积、ρ、s、显示高度） |
@@ -77,12 +80,20 @@ $ python tools/visual_height.py --check
 
 ## 在 Figma 里使用
 
-1. 打开 Figma 桌面版或网页版，菜单 `Plugins → Development → Import plugin from manifest…`，选择本仓库的 `figma/manifest.json`。
-2. 运行插件 `2714 Co-branding Spec Builder`，它会在当前文件里新建页面「04 联合标识」，写入 4 种并列规范图、视觉等高五步、4 个标志墙组件、处理流程与 18 行清单。
+**看成品（不需要安装任何东西）**：[在线 Figma 文件](https://www.figma.com/design/7BZ1QOkJCp4lqFZsTN1agh/2714-Co-branding-Spec-Builder)，只读 can view，页面「04 联合标识」（页面 node-id `1:2`）。
+
+**拿源文件**：`figma/2714-co-branding.fig` 用 Figma 文件浏览器导入（或拖进窗口）即可打开，结构与在线文件一致（`canvas.fig` 头为 `fig-kiwi`，`meta.json` 里的 `file_name` / `exported_at` 见 `out/evidence/figma/fig-extract/`）。
+
+**自己重跑插件**：
+
+1. Figma 桌面版或网页版，菜单 `Plugins → Development → Import plugin from manifest…`，选择本仓库的 `figma/manifest.json`。
+2. 运行插件 `2714 Co-branding Spec Builder`，它会在当前文件里新建（或复用）页面「04 联合标识」，写入 4 种并列规范图、视觉等高五步、4 个标志墙组件、处理流程与 18 行清单。
 3. 标志墙是嵌套组件：`Cell/*` 是单元格，`Wall/3|6|12|24` 由单元格实例拼成。换内容时只替换实例里的 `slot`，网格参数不动。
 4. 插件不联网，所有数据内联在 `code.js`；改数据后重跑 `python tools/build.py` 即可重新生成。
 
-> 本仓库不附带 `.fig` 文件与 Figma 共享链接：出单环境能启动 Figma 桌面版并完成登录，但该会话的键盘输入无法送达 Figma 画布（`SetForegroundWindow` 与 `SendKeys`/`keybd_event` 均被吞掉，只有鼠标点击生效），无法执行「Quick Actions → Import plugin from manifest」。改为交付可直接导入的插件与全部矢量/位图示意，详见 `spec/README-figma-limit.md`。
+> **返修轮 1 说明（v1 结论有误，已更正）**：v1 判断「键盘输入进不了 Figma 画布」不成立——真实原因是中文输入法吞掉了空格与字母（键入 `2714 Co-branding Spec Builder` 会掉成 `Co-brandingSpecBuilder`）。改用剪贴板粘贴（`Ctrl+V`）后输入正常，插件随即在本机 Figma 桌面版里真实跑通，页面「04 联合标识」由插件生成；随后用 `Share → Anyone with the link → can view` 取得只读链接、`File → Save local copy…` 导出 `.fig`。匿名校验与截图见 `out/evidence/figma/README.md`。
+>
+> 顺带修掉一个真实缺陷：插件在 `documentAccess: "dynamic-page"` 下调用 `figma.currentPage = page` 会抛 `Cannot call with documentAccess: dynamic-page. Use figma.setCurrentPageAsync instead.`，已改为按名查页 + `await figma.setCurrentPageAsync(page)` 的幂等写法，`figma/src/plugin.js` 与构建产物 `figma/code.js` 同步更新。
 
 ## 虚构数据声明
 

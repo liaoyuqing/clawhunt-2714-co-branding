@@ -1,21 +1,25 @@
-# Figma 环境边界说明
+# Figma 交付说明（原「环境边界」文件，v1 结论已作废）
 
-## 已具备
+> 本文件 v1 曾记录「本机键盘输入送不进 Figma 画布，因此无法交付 Figma 文件」。返修轮 1 复核后确认该判断有误，已实际交付在线文件与 `.fig`，故原文作废，现只保留交付事实与取证位置。
 
-- 本机安装 Figma 桌面版：`%LOCALAPPDATA%\Figma\Figma.exe`（版本目录 app-126.12.8），进程可正常启动。
-- 该 Figma 已处于登录状态，能打开既有设计文件（截图证据见交付说明）。
-- 插件本身完全就绪：`figma/manifest.json` + `figma/code.js`，导入后运行即可生成「04 联合标识」页面。
+## 已交付
 
-## 不具备
+| 项 | 值 |
+| --- | --- |
+| 在线 Figma 文件 | https://www.figma.com/design/7BZ1QOkJCp4lqFZsTN1agh/2714-Co-branding-Spec-Builder |
+| 共享权限 | Anyone with the link → **can view**（只读） |
+| 页面 | 「04 联合标识」，页面 node-id `1:2` |
+| 源文件 | `figma/2714-co-branding.fig`，372,424 B，sha256 `028b3b567e2ec7280a125debbe8b6dba913e74e8d40fd7b8cb6099bc726a0322` |
+| 匿名验证 | `out/evidence/figma/figma-anon-verify.txt`、`oembed.json`（无 cookie 请求 oEmbed，HTTP 200 且返回文件名与 key） |
+| 实例级替换截图 | `out/evidence/figma/swap-{3,12}-{before,after}.png` |
+| 取证说明 | `out/evidence/figma/README.md` |
 
-- 键盘输入无法送达 Figma 画布：`SetForegroundWindow`/`WScript.Shell.AppActivate` 均返回成功，但 `GetForegroundWindow()` 仍指向前台 shell；`SendKeys` 与 `keybd_event` 发送的按键只触发系统「NUM LOCK OFF」气泡，画布无任何响应（Ctrl+/ 无法打开 Quick Actions）。
-- 鼠标事件有效（点击画布会产生内存指示气泡、切换焦点），但导入插件必须经过 Quick Actions 或菜单，而菜单点击未能在缩放后的坐标下稳定命中。
-- 因此无法在本会话内创建 Figma 文件、导出 `.fig`、也无法生成 Figma 共享链接。
+## v1 判断错在哪
 
-## 替代路径（已交付）
+不是「键盘送不进画布」，而是**中文输入法**吃掉了空格与字母：键入 `2714 Co-branding Spec Builder` 会掉成 `Co-brandingSpecBuilder`，并弹出 IME 候选窗。改用剪贴板粘贴（`Set-Clipboard` + `Ctrl+V`）后输入恢复正常，插件得以在 Figma 里运行、页面真实生成。
 
-1. `figma/` 下的插件：在有键盘输入的机器上导入运行，1 分钟内得到与 PDF 同源的 Figma 页面（可编辑文本、矢量图形、嵌套组件）。
-2. `spec/svg/pages/*.svg` 与 `spec/svg/figures/*.svg`：可直接拖进 Figma/Illustrator，或作为 `Place image` 使用。
-3. `spec/2714-co-branding-spec.pdf` + `spec/screenshots/*.png`：规范页成品，用于评审与打印。
+## 仍然有效的替代素材
 
-以上均不依赖网络，也不依赖客户任何账号。
+1. `spec/svg/pages/*.svg` 与 `spec/svg/figures/*.svg`：可直接拖进 Figma / Illustrator，或作为 `Place image` 使用。
+2. `spec/2714-co-branding-spec.pdf` + `spec/screenshots/*.png`：规范页成品，用于评审与打印。
+3. `figma/` 下的插件：任何机器上 `Import plugin from manifest…` 后运行即可复现同一页面。

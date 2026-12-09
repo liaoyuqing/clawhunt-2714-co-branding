@@ -1,0 +1,16 @@
+{
+  "name": "2714 Swap Evidence",
+  "id": "clawhunt-2714-swap-evidence",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ],
+    "reasoning": "取证插件不联网"
+  }
+}

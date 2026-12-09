@@ -396,9 +396,14 @@ async function pickFonts() {
 
 async function main() {
   const fontName = await pickFonts();
-  const page = figma.createPage();
-  page.name = "04 联合标识";
-  figma.currentPage = page;
+  // dynamic-page：必须用 setCurrentPageAsync；重复运行先清空同名页，保证幂等
+  let page = figma.root.children.filter(function (p) { return p.name === "04 联合标识"; })[0];
+  if (!page) {
+    page = figma.createPage();
+    page.name = "04 联合标识";
+  }
+  await figma.setCurrentPageAsync(page);
+  page.children.slice().forEach(function (n) { n.remove(); });
   try { page.backgrounds = paint("#FFFFFF"); } catch (e) {}
 
   text(page, 0, 48, "04 联合标识", 34, PAL.ink900, 600);
